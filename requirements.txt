@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+tldextract
+pytest
+fastapi
+uvicorn
+python-multipart
+httpx
+requests
+beautifulsoup4
+pillow
+opencv-python-headless
+pytesseract
